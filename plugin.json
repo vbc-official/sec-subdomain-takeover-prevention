@@ -1,0 +1,17 @@
+{
+  "name": "sec-subdomain-takeover-prevention",
+  "displayName": "Auditing DNS CNAMEs to Prevent Dangling Subdomain Takeovers (Kiểm toán DNS CNAME để ngăn chiếm đoạt Subdomain treo)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-subdomain-takeover-prevention",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Auditing DNS CNAMEs to Prevent Dangling Subdomain Takeovers | Kiểm toán DNS CNAME để ngăn chiếm đoạt Subdomain treo - Phát hiện, xử lý và phòng ngừa bản ghi DNS CNAME, A",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-subdomain-takeover-prevention (Kiểm toán DNS CNAME để ngăn chiếm đoạt Subdomain treo) to my current task",
+    "Validate inputs and checklist for sec-subdomain-takeover-prevention"
+  ]
+}
